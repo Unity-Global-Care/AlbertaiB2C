@@ -130,7 +130,7 @@ export default function Support() {
     },
     {
       question: "How do I contact support?",
-      answer: `Our team is always here to help. Email us anytime at ${SUPPORT_EMAIL} or call us at 800-314-0255. We respond as quickly as possible so you never feel stuck or alone.`
+      answer: `Our team is always here to help. Email us anytime at ${SUPPORT_EMAIL} or call us at 800.315.1217. We respond as quickly as possible so you never feel stuck or alone.`
     }
   ]
 
@@ -208,11 +208,11 @@ export default function Support() {
                               {way.contact}
                             </a>
                             <a 
-                              href="tel:800-314-0255"
+                              href="tel:8003151217"
                               className="flex items-center text-primary-600 hover:text-primary-700 font-medium text-lg"
                             >
                               <Phone className="h-5 w-5 mr-2" />
-                              800-314-0255
+                              800.315.1217
                             </a>
                           </div>
                         </div>

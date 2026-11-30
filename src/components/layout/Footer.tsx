@@ -261,7 +261,7 @@ function Footer() {
             </div>
             <div className="flex items-center space-x-2 text-sm text-gray-400">
               <Phone className="h-4 w-4" />
-              <span>800-314-0255</span>
+              <span>800.315.1217</span>
             </div>
           </div>
         </div>
